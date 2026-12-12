@@ -215,6 +215,6 @@ El sistema usa estas reglas. Están en `src/rules.js`; cámbialas a tus números
 
 ## 13. Qué NO copiar tal cual
 
-- Las reglas de huella, flete y anticipo son de Velnora. Tu tienda puede tener otros números.
-- Las plantillas tienen el tono y los productos de Velnora. Cámbialas por las tuyas.
+- Las reglas de huella, flete y anticipo son ejemplos de una tienda concreta. Tu tienda puede tener otros números.
+- Las plantillas de ejemplo tienen un tono y unos productos concretos. Cámbialas por las tuyas.
 - Los IDs de número, WABA y tienda son únicos de cada cuenta: los tuyos van en tu `.env`.
