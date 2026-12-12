@@ -1,0 +1,16 @@
+{
+  "name": "kapso-cod-setup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Confirmación de pedidos contra entrega por WhatsApp con Kapso",
+  "scripts": {
+    "verificar": "node scripts/verificar.js",
+    "listar-plantillas": "node scripts/listar-plantillas.js",
+    "test": "node --test test/rules.test.js"
+  },
+  "dependencies": {
+    "@kapso/whatsapp-cloud-api": "latest",
+    "dotenv": "^16.4.5"
+  }
+}

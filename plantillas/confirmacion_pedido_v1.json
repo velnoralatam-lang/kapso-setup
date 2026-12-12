@@ -1,0 +1,7 @@
+{
+  "name": "confirmacion_pedido_v1",
+  "category": "UTILITY",
+  "language": "es_CO",
+  "body": "Hola {{1}}, queremos confirmar los detalles de tu pedido:\n\nProducto: {{2}}\nValor: ${{3}}\nDirección: {{4}}, {{5}}\n\nSi todo está correcto, responde Sí y lo preparamos para envío.",
+  "ejemplo": ["Ana", "Producto de ejemplo", "89900", "Calle 10 # 5-20", "Bogotá"]
+}

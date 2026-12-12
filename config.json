@@ -1,0 +1,28 @@
+{
+  "_nota": "Valores de ejemplo. Confírmalos con el dueño de la tienda antes de usarlos.",
+  "moneda": "COP",
+  "pais_codigo": "57",
+  "anticipo": {
+    "devolucion_maxima": 0.5,
+    "entrega_minima": 0.6,
+    "flete_maximo": 28000,
+    "multiplicador_flete": 2
+  },
+  "limites": {
+    "mensajes_por_pedido": 3,
+    "mensajes_por_dia": 200
+  },
+  "horario_recordatorios": {
+    "inicio": 7,
+    "fin": 20
+  },
+  "plantillas": {
+    "confirmacion": "confirmacion_pedido_v1",
+    "recordatorio_1": "confirmacion_recordatorio_1",
+    "recordatorio_2": "confirmacion_recordatorio_2",
+    "guia": "guia_generada",
+    "en_reparto": "en_reparto",
+    "idioma": "es_CO"
+  },
+  "telefonos_excluidos": []
+}

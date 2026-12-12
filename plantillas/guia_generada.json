@@ -1,0 +1,7 @@
+{
+  "name": "guia_generada",
+  "category": "UTILITY",
+  "language": "es_CO",
+  "body": "Hola {{1}}, tu guía de envío ya fue generada: {{2}} con la transportadora {{3}}.\n\nPuedes seguir tu pedido en la página de la transportadora o con el botón de abajo.",
+  "ejemplo": ["Ana", "123456789", "Interrapidísimo"]
+}
